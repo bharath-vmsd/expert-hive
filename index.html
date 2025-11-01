@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quotation – Expert Hive Platform</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="header">
+      <h1>Quotation</h1>
+      <p><strong>Client:</strong> Abhishek Sharma (Founder, Expert Hive)<br>
+      <strong>Date:</strong> <span id="date"></span></p>
+    </div>
+
+    <script>
+    document.getElementById("date").textContent = new Date().toLocaleDateString();
+    </script>
+
+    <div class="section">
+    <h2>Project Name: Expert Hive – Mentorship Marketplace Platform</h2>
+    <p>A web platform that connects students and professionals with verified industry experts for one-on-one mentorship sessions.</p>
+    </div>
+
+    <div class="section">
+    <h2>Scope of Work (As per Requirements Document)</h2>
+
+    <h3>Core Features (MVP):</h3>
+    <ul>
+      <li>Responsive, mobile-first website development</li>
+      <li>Home Page with brand messaging, CTA buttons & testimonials</li>
+      <li>Find a Mentor page with search & filters (Domain, Availability, Price)</li>
+      <li>Expert profile pages with experience, pricing & booking button</li>
+      <li>Mentor application / onboarding form</li>
+      <li>Booking system with time slot selection</li>
+      <li>Razorpay payment gateway integration</li>
+      <li>Passwordless Email Login (Supabase Auth)</li>
+      <li>Automatic Google Meet link creation for confirmed bookings</li>
+      <li>User and Expert confirmation emails</li>
+      <li>Admin Dashboard (view experts, bookings, payouts, CSV export)</li>
+    </ul>
+    </div>
+
+    <div class="section">
+    <h2>Technology Architecture</h2>
+    <div class="tech-grid">
+        <div class="tech-card">
+            <div class="tech-icon">
+                <img src="./next.js.svg" alt="" width="40">
+            </div>
+            <h3>Next.js</h3>
+            <p>App Router, Server Components</p>
+        </div>
+        <div class="tech-card">
+            <div class="tech-icon">
+                <img src="./tailwind-css.svg" alt="" width="40">
+            </div>
+            <h3>Tailwind CSS</h3>
+            <p>Modern Component System</p>
+        </div>
+        <div class="tech-card">
+            <div class="tech-icon">
+                <img src="./supabase.svg" alt="" width="40">
+            </div>
+            <h3>Supabase</h3>
+            <p>Database, Auth, Storage, API</p>
+        </div>
+        <div class="tech-card">
+            <div class="tech-icon">
+                <img src="./razorpay-icon.svg" alt="" width="100">
+            </div>
+            <h3>Razorpay</h3>
+            <p>Standard Checkout</p>
+        </div>
+        <div class="tech-card">
+            <div class="tech-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM9 14H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2zm-8 4H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2z" fill="#4285F4"/><path d="M5 10h14v10H5z" fill="none"/><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z" fill="none"/><path d="M9 14H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2zm-8 4H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2z" fill="#FFFFFF"/></svg>
+            </div>
+            <h3>Google Calendar</h3>
+            <p>API for Meeting Links</p>
+        </div>
+        <div class="tech-card">
+            <div class="tech-icon">
+                <svg width="48" height="48" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.49998 1L6.92321 2.00307L1.17498 12L0.599976 13H1.7535H13.2464H14.4L13.825 12L8.07674 2.00307L7.49998 1ZM7.49998 3.00613L2.3285 12H12.6714L7.49998 3.00613Z" fill="#fff"/></svg>
+            </div>
+            <h3>Vercel</h3>
+            <p>Optimized Hosting</p>
+        </div>
+    </div>
+    </div>
+
+    <div class="section">
+    <h2>Deliverables</h2>
+    <ul>
+      <li>Fully functional live website</li>
+      <li>Complete Admin Access</li>
+      <li>Setup of Supabase & Database Schema</li>
+      <li>Integrated Razorpay live keys & test environment</li>
+      <li>Google Calendar & Meet link automation</li>
+      <li>SEO-ready + Analytics setup</li>
+    </ul>
+    </div>
+
+    <div class="section">
+    <h2>Project Timeline</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>UI/UX + Landing + Mentor Listing</h3>
+                <p>Week 1–2</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>Booking Flow + Emails + Auth</h3>
+                <p>Week 3–4</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>Payments + Meet Link Automation</h3>
+                <p>Week 5</p>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <h3>Admin Panel + Testing + Launch</h3>
+                <p>Week 6</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="section">
+    <h2>Cost Estimate</h2>
+    <table>
+    <tr><th>Description</th><th>Amount (INR)</th></tr>
+    <tr><td>End-to-end Web Application Development</td><td>₹60,000</td></tr>
+    <tr class="total"><td>Total</td><td>₹60,000</td></tr>
+    </table>
+    </div>
+
+    <div class="section">
+    <h2>Payment Terms</h2>
+    <ul>
+      <li>40% Advance to begin the project</li>
+      <li>30% After booking & payment system completion</li>
+      <li>30% On final delivery & deployment</li>
+    </ul>
+    </div>
+
+    <div class="section contact">
+    <h2>Contact</h2>
+    <p><strong>Prepared By:</strong> Bharath<br>
+    <strong>Email:</strong> Bharath@vmsd.in<br>
+    <strong>Phone:</strong> +91 8787545171</p>
+    </div>
+</div>
+
+</body>
+</html>
